@@ -202,7 +202,7 @@ ${adminState[chatId].message}`,
           worker.telegramId,
           `📢  Sayt yangilandi!
 
-🆕 Versiya: ${state.version}
+🆕 Versiya: Sakura ${state.version}
 
 Yangilanish haqida:
 
